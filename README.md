@@ -37,7 +37,3 @@ corretor-redacao-enem/
 - As faixas de contagem ("como usar na prática") são **heurísticas de calibragem** criadas para dar consistência à correção. Não são critérios oficiais do Inep.
 - A nota gerada é uma **estimativa**. Na prova real, dois avaliadores corrigem de forma independente, a nota final é a média e a variação entre corretores é comum.
 - A skill não substitui um professor nem a correção oficial.
-
-## Licença
-
-Defina a licença antes de publicar (por exemplo, MIT). A cartilha do Inep pode ser reproduzida citando a fonte, conforme o próprio documento.
